@@ -21,11 +21,11 @@ To make the library as easy as possible to use, we want to create a great struct
 >>>`residential\`  
 
 >`facades\`  
->>`fences\`
+>>`fences\`  
 >>`airport\`   
 >>>`terminals\`    
 >>>`towers\`  
->>>`hangars\` 
+>>>`hangars\`  
 
 >`forests\`  
 >>`european\`
