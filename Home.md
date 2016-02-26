@@ -7,3 +7,5 @@ The Real World Library is an open library of objects, facades, polygons, strings
 Anyone can contribute items to the library, but they must read, understand and agree to the [[licensing terms]] of the Real Word Library.
 
 Likewise, anyone can download the Real World Libraries for use in scenery packages or to use as a user as long as they read, understand and agree to the usage [[licensing terms]].
+
+**[[Library Structure]]**
