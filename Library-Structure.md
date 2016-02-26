@@ -2,6 +2,7 @@ To make the library as easy as possible to use, we want to create a great struct
 
 `RealWorldLibrary\   `  
 >`    objects\     `  
+>>`aircraft`  
 `    facades\     `  
 `    forests\     `  
 `    polygons\   `    
