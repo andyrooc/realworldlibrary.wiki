@@ -10,11 +10,11 @@ To make the library as easy as possible to use, we want to create a great struct
 >>>`military\`  
 
 >>`buildings\`  
->>>`airport\`  
->>>>`terminals`  
->>>>`towers`
->>>>`hangars`
->>>>`fuel`
+>>>`airport\`   
+>>>>`terminals\`    
+>>>>`towers\`  
+>>>>`hangars\`  
+>>>>`fuel\`  
 
 >>>`commercial\`  
 >>>`industrial\`    
