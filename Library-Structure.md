@@ -20,6 +20,13 @@ To make the library as easy as possible to use, we want to create a great struct
 >>>`industrial\`    
 >>>`residential\`  
 
+>>`vehicles\` 
+>>>`commercial\` 
+>>>`official\`
+>>>`cars\`
+>>>`buses\`
+>>>`trucks\`
+
 >`facades\`  
 >>`fences\`  
 >>`airport\`   
