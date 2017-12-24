@@ -38,7 +38,7 @@ To make the library as easy as possible to use, we want to create a great struct
 >>`other\`  
 
 >`forests\`  
->>`european\`
+>>`european\`  
 >>`north-american\`  
 >>`semi-tropical\`  
 >>`tropical\`  
