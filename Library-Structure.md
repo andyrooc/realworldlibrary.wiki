@@ -6,7 +6,7 @@ To make the library as easy as possible to use, we want to create a great struct
 >>>`airliners\`  
 >>>`turboprop\`  
 >>>`ga\`  
->>>`business jet\`  
+>>>`business-jet\`  
 >>>`military\`  
 
 >>`buildings\`  
@@ -14,7 +14,9 @@ To make the library as easy as possible to use, we want to create a great struct
 >>>>`terminals\`    
 >>>>`towers\`  
 >>>>`hangars\`  
->>>>`fuel\`  
+>>>>`fuel\`
+>>>>`service\`
+>>>>`sheds\`
 
 >>>`commercial\`  
 >>>`industrial\`    
@@ -32,10 +34,15 @@ To make the library as easy as possible to use, we want to create a great struct
 >>`airport\`   
 >>>`terminals\`    
 >>>`towers\`  
->>>`hangars\`  
+>>>`hangars\` 
+>>`other\`  
 
 >`forests\`  
 >>`european\`
+>>`north-american\`
+>>`semi-tropical\`
+>>`tropical\`
+>>`arid\`
 
 >`polygons\`  
 >>`taxi-signs\`  
