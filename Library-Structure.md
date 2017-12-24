@@ -14,12 +14,12 @@ To make the library as easy as possible to use, we want to create a great struct
 >>>>`terminals\`    
 >>>>`towers\`  
 >>>>`hangars\`  
->>>>`fuel\`
->>>>`service\`
->>>>`sheds\`
+>>>>`fuel\`  
+>>>>`service\`  
+>>>>`sheds\`  
 
 >>>`commercial\`  
->>>`industrial\`    
+>>>`industrial\`  
 >>>`residential\`  
 
 >>`vehicles\`    
@@ -34,15 +34,15 @@ To make the library as easy as possible to use, we want to create a great struct
 >>`airport\`   
 >>>`terminals\`    
 >>>`towers\`  
->>>`hangars\` 
+>>>`hangars\`  
 >>`other\`  
 
 >`forests\`  
 >>`european\`
->>`north-american\`
->>`semi-tropical\`
->>`tropical\`
->>`arid\`
+>>`north-american\`  
+>>`semi-tropical\`  
+>>`tropical\`  
+>>`arid\`  
 
 >`polygons\`  
 >>`taxi-signs\`  
