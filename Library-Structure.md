@@ -28,6 +28,12 @@ To make the library as easy as possible to use, we want to create a great struct
 >>>`cars\`    
 >>>`buses\`    
 >>>`trucks\`    
+>>>`boats\`   
+
+>>`decorations`  
+>>`equipment`  
+>>`lights`  
+>>`autogen`  
 
 >`facades\`  
 >>`fences\`  
@@ -48,4 +54,6 @@ To make the library as easy as possible to use, we want to create a great struct
 >>`taxi-signs\`  
 >>`taxi-fills\`  
 
+>`lines\`  
+ 
 >`attribution`  
