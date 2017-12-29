@@ -30,10 +30,11 @@ To make the library as easy as possible to use, we want to create a great struct
 >>>`trucks\`    
 >>>`boats\`   
 
->>`decorations`  
->>`equipment`  
->>`lights`  
->>`autogen`  
+>>`decorations\`  
+>>`equipment\`  
+>>`lights\`  
+>>`autogen\`  
+>>`people\`  
 
 >`facades\`  
 >>`fences\`  
